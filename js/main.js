@@ -29,7 +29,7 @@ initScrollSpy();
 initUpdated();
 initCounter();
 initModal();
-loadPublications();
+if (listEl) loadPublications();
 
 function initTheme() {
   const button = document.querySelector(".theme-toggle");
@@ -45,7 +45,7 @@ function initTheme() {
       ? '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2V2m0 20v-2.2M4.2 12H2m20 0h-2.2M6.1 6.1 4.6 4.6m14.8 14.8-1.5-1.5M17.9 6.1l1.5-1.5M4.6 19.4l1.5-1.5M12 7.2A4.8 4.8 0 1 0 16.8 12 4.8 4.8 0 0 0 12 7.2z"/></svg>'
       : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>';
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", dark ? "#0B1120" : "#FFFFFF");
+    if (meta) meta.setAttribute("content", dark ? "#0F172A" : "#F8F9FA");
   };
 
   apply(root.dataset.theme === "dark" ? "dark" : "light");

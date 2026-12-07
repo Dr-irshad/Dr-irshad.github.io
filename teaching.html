@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teaching Portfolio · Dr Muhammad Irshad Ibrahim</title>
+  <meta name="description" content="Teaching portfolio of Dr Muhammad Irshad Ibrahim: COMP232 Artificial Intelligence, COMP240 Machine Learning, and CS-501 MS Computer Vision.">
+  <meta name="theme-color" content="#F8F9FA">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet">
+  <script>
+    try {
+      if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
+    } catch (error) {}
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#teaching">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Primary">
+      <a class="brand" href="index.html">Dr Muhammad Irshad Ibrahim</a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#biography">Biography</a></li>
+        <li><a href="index.html#education">Education</a></li>
+        <li><a href="index.html#research">Research &amp; Startups</a></li>
+        <li><a href="teaching.html" class="is-active">Teaching</a></li>
+        <li><a href="index.html#projects">Projects &amp; Publications</a></li>
+        <li><a href="index.html#awards">Awards &amp; Activities</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="teaching">
+    <section class="hero">
+      <div class="wrap">
+        <h1>Dr Muhammad Irshad Ibrahim</h1>
+        <p class="lede">Teaching portfolio · AI lecturer and applied computer vision researcher</p>
+        <p class="lede">University email: <a href="mailto:irshad.ibrahim@mul.edu.pk">irshad.ibrahim@mul.edu.pk</a></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <h2>Teaching philosophy</h2>
+        <p class="lead">I teach AI in the lab, not only from slides. Students write Python, train small models in PyTorch, and inspect real images with OpenCV. Workshops move from a working notebook to a short demo, including a YOLO detection lab, so the method is something they can run and explain.</p>
+
+        <h2>Course directory</h2>
+        <div class="course-grid">
+          <article class="card course-card" id="comp232">
+            <p class="course-code">COMP232</p>
+            <h3>Artificial Intelligence</h3>
+            <p>Search, knowledge, and an introduction to learning, with Python labs beside each topic.</p>
+            <p class="course-links">
+              <a href="#comp232-syllabus">Sample syllabus</a>
+              <a href="#comp232-labs">Lab manual</a>
+            </p>
+          </article>
+          <article class="card course-card" id="comp240">
+            <p class="course-code">COMP240</p>
+            <h3>Machine Learning</h3>
+            <p>Supervised models, evaluation, and a PyTorch path from features to a trained network.</p>
+            <p class="course-links">
+              <a href="#comp240-syllabus">Sample syllabus</a>
+              <a href="#comp240-labs">Lab manual</a>
+            </p>
+          </article>
+          <article class="card course-card" id="cs501">
+            <p class="course-code">CS-501</p>
+            <h3>MS Computer Vision</h3>
+            <p>Image processing, classical vision, and detection, ending in an OpenCV and YOLO workshop.</p>
+            <p class="course-links">
+              <a href="#cs501-syllabus">Sample syllabus</a>
+              <a href="#cs501-labs">Lab manual</a>
+            </p>
+          </article>
+        </div>
+
+        <h2 id="comp232-syllabus">COMP232 sample syllabus</h2>
+        <p class="lede">A sample outline for Artificial Intelligence. It is a teaching sketch, not an official university calendar.</p>
+        <ol class="outline">
+          <li>Agents, environments, and problem formulation.</li>
+          <li>Uninformed and informed search.</li>
+          <li>Adversarial search and simple games.</li>
+          <li>Constraint satisfaction.</li>
+          <li>Knowledge representation and inference.</li>
+          <li>Introduction to learning, from data to a model.</li>
+        </ol>
+        <h3 id="comp232-labs">COMP232 labs</h3>
+        <ul class="outline">
+          <li>Python setup and a first search implementation.</li>
+          <li>Compare BFS, DFS, and A* on the same map.</li>
+          <li>A small game tree and a heuristic.</li>
+          <li>Notebook: fit a simple classifier and report accuracy.</li>
+        </ul>
+
+        <h2 id="comp240-syllabus">COMP240 sample syllabus</h2>
+        <p class="lede">A sample outline for Machine Learning.</p>
+        <ol class="outline">
+          <li>Data, features, train and test splits.</li>
+          <li>Linear models and regularization.</li>
+          <li>Trees, ensembles, and error analysis.</li>
+          <li>Neural networks in PyTorch.</li>
+          <li>Validation, overfitting, and metrics.</li>
+          <li>A short applied project with a written evaluation.</li>
+        </ol>
+        <h3 id="comp240-labs">COMP240 labs</h3>
+        <ul class="outline">
+          <li>Load a table, clean it, and plot a baseline.</li>
+          <li>Train and compare two scikit-learn models.</li>
+          <li>PyTorch: a small network, loss curve, and held-out score.</li>
+          <li>Error review: which examples the model misses, and why.</li>
+        </ul>
+
+        <h2 id="cs501-syllabus">CS-501 sample syllabus</h2>
+        <p class="lede">A sample outline for the MS computer vision course.</p>
+        <ol class="outline">
+          <li>Images as arrays. Color, filtering, and edges in OpenCV.</li>
+          <li>Features and matching.</li>
+          <li>Classical detection and segmentation.</li>
+          <li>Convolutional detectors and YOLO.</li>
+          <li>Workshop: train or run a detector and read its failures.</li>
+          <li>Project presentation on a vision task the student can demo.</li>
+        </ol>
+        <h3 id="cs501-labs">CS-501 labs</h3>
+        <ul class="outline">
+          <li>OpenCV notebook: read, resize, filter, and save an image.</li>
+          <li>Edge and contour lab with a short written observation.</li>
+          <li>YOLO workshop: run detection, then change the confidence threshold and record what changes.</li>
+          <li>Mini demo: one pipeline from image to a marked result.</li>
+        </ul>
+
+        <h2>Student supervision</h2>
+        <div class="startup-grid">
+          <article class="card">
+            <h3>MS capstone</h3>
+            <p>Vision-language defect detection. Students connect a detector with a written check so a reported defect has to match what the model actually saw.</p>
+          </article>
+          <article class="card">
+            <h3>BS capstone</h3>
+            <p>Medical image segmentation. Students mark a structure on a scan, measure overlap with a reference mask, and explain the cases the model misses.</p>
+          </article>
+        </div>
+
+        <h2>How a lab is marked</h2>
+        <ul class="outline">
+          <li>The notebook runs from a clean start.</li>
+          <li>The result is shown, not only described.</li>
+          <li>The student can say what failed and what they would change.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>© <span id="year">2026</span> Dr Muhammad Irshad Ibrahim. Last updated <time id="last-updated" datetime="2026-12-07">7 December 2026</time>.</p>
+      <p><a href="index.html">Back to the homepage</a></p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+  <script>
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+  </script>
+</body>
+</html>
