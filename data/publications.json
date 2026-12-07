@@ -166,7 +166,7 @@
       "venue": "Open-source project",
       "status": "Industrial inspection",
       "summary": "Detects mouse bites, spurs, missing holes, shorts, open circuits, and spurious copper on printed circuit boards with YOLO and comparative detectors.",
-      "abstract": "PCBGuard classifies six printed-circuit defect types: mouse bite, spur, missing hole, short, open circuit, and spurious copper. The repository compares YOLOv8, YOLOv5, Faster R-CNN, and EfficientNet on an augmented board set. The result table lists YOLOv8 at 0.94 precision, 0.92 recall, and 0.93 F1. The work was developed with Umar Farooq. A related manufacturing study, RT-DefectNet, is under review at IEEE Transactions on Systems, Man, and Cybernetics: Systems.",
+      "abstract": "PCBGuard classifies six printed-circuit defect types: mouse bite, spur, missing hole, short, open circuit, and spurious copper. The repository compares YOLOv8, YOLOv5, Faster R-CNN, and EfficientNet on an augmented board set. The result table lists YOLOv8 at 0.94 precision, 0.92 recall, and 0.93 F1. The work was developed with Umar Farooq. A related manufacturing study, RT-DefectNet, is in co-author revision before submission to an IEEE Transactions journal.",
       "image": "assets/papers/pcb-arch.jpg",
       "links": {
         "code": "https://github.com/Dr-irshad/PCBGuard-AI-Powered-PCB-Defect-Detection-and-Analysis"
@@ -208,14 +208,14 @@
     {
       "id": "modsense",
       "kind": "project",
-      "title": "ModSense: Adaptive-Stride Edge Video Analytics",
+      "title": "ModSense: Adaptive-Stride Multi-Stream Orchestration and Hybrid Neuro-Symbolic Verification",
       "authors": [
         "Dr Muhammad Irshad Ibrahim"
       ],
       "venue": "Open-source project",
       "status": "Edge video analytics",
       "summary": "Keeps up to 24 camera lanes on one local box. A stride scheduler, a 3-frame check, and a kinematic fall rule store labels only, after head pixels are masked.",
-      "abstract": "ModSense is an air-gapped edge video pipeline. As more lanes are active, the stride grows, up to 8, so not every frame reaches a detector slot. An incident is written only after 3 consecutive positive stride ticks. The fall check is a state machine on the hip and shoulder, not a class name. Face and head joints are masked before a frame can be logged, and the on-premises database stores the label rather than the pixels. The repository does not ship weights, site recordings, or stream credentials. A manuscript is under preparation for IEEE Transactions on Artificial Intelligence.",
+      "abstract": "ModSense is an air-gapped edge video pipeline. As more lanes are active, the stride grows, up to 8, so not every frame reaches a detector slot. An incident is written only after 3 consecutive positive stride ticks. The fall check is a state machine on the hip and shoulder, not a class name. Face and head joints are masked before a frame can be logged, and the on-premises database stores the label rather than the pixels. The repository does not ship weights, site recordings, or stream credentials. The manuscript is being prepared for IEEE Transactions on Artificial Intelligence (2027).",
       "image": "assets/papers/modsense-logo.png",
       "links": {
         "code": "https://github.com/Dr-irshad/ModSense-portfolio"
@@ -224,7 +224,7 @@
     {
       "id": "brain-tumor",
       "kind": "project",
-      "title": "Spatially Grounded Brain Tumor Analysis with YOLO-Attention and ModVoxel",
+      "title": "Attention-Guided Multi-Scale Brain Tumor Detection and Ensemble Volumetric Segmentation for Hallucination-Suppressed MRI Diagnostic Reporting",
       "authors": [
         "Dr Muhammad Irshad Ibrahim",
         "Umar Farooq",
@@ -233,9 +233,9 @@
         "Baig Faisal Nouman"
       ],
       "venue": "Biomedical Signal Processing and Control",
-      "status": "Under review",
+      "status": "With Editor",
       "summary": "Detects and segments brain tumors on MRI with YOLO-Attention and a four-backbone ensemble, then drafts a report checked against the box, the volume, and a confidence threshold.",
-      "abstract": "This repository is the reference implementation of a manuscript under review at Biomedical Signal Processing and Control. MRI slices are resampled and passed through a YOLO-Attention detector and a weighted segmentation ensemble (EfficientNet-B3, Inception-ResNet, ResNet, and DenseNet). ModVoxel-7B drafts a report that is checked against the detection box, the segmented volume, and a confidence threshold. The manuscript reports 97.70% top-1 classification accuracy and a volumetric Dice score of 0.905. Outputs are a research reference, not a diagnosis.",
+      "abstract": "This repository is the reference implementation of a manuscript submitted to Biomedical Signal Processing and Control. It is currently with the editor. MRI slices are resampled and passed through a YOLO-Attention detector and a weighted segmentation ensemble (EfficientNet-B3, Inception-ResNet, ResNet, and DenseNet). ModVoxel-7B drafts a report that is checked against the detection box, the segmented volume, and a confidence threshold. The manuscript reports 97.70% top-1 classification accuracy and a volumetric Dice score of 0.905. Outputs are a research reference, not a diagnosis.",
       "image": "assets/papers/brain-data.png",
       "links": {
         "code": "https://github.com/Dr-irshad/Spatially-Grounded-Brain-Tumor-Analysis-with-YOLO-Attention-ModVoxel-LLM"
@@ -304,6 +304,32 @@
       "links": {
         "code": "https://github.com/Dr-irshad/NephroScan-AI-Powered-Kidney-Disease-Diagnosis"
       }
+    },
+    {
+      "id": "stroke-sketch",
+      "kind": "project",
+      "title": "Evaluating Attention-Guided Stroke Location Inversion for Explainable Sketch Recognition: A Paired Multi-Seed Study",
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim"
+      ],
+      "venue": "Scientific Reports",
+      "status": "Final peer review",
+      "year": "2026",
+      "summary": "Revised manuscript in the final stage of peer review at Scientific Reports (Springer Nature).",
+      "abstract": "The revised manuscript, Evaluating Attention-Guided Stroke Location Inversion for Explainable Sketch Recognition: A Paired Multi-Seed Study, is in the final stage of peer review at Scientific Reports (Springer Nature)."
+    },
+    {
+      "id": "rt-defectnet",
+      "kind": "project",
+      "title": "RT-DefectNet",
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim"
+      ],
+      "venue": "IEEE Transactions",
+      "status": "Co-author revision",
+      "year": "2026",
+      "summary": "The manuscript is with co-authors for revision before submission to an IEEE Transactions journal.",
+      "abstract": "RT-DefectNet is undergoing co-author revision prior to submission to an IEEE Transactions journal."
     }
   ]
 }

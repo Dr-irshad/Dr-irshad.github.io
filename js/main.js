@@ -214,7 +214,8 @@ function renderCard(item, publicationNumber) {
   meta.appendChild(venue);
   if (item.status) {
     const badge = document.createElement("span");
-    badge.className = "badge" + (item.status === "Under review" ? " badge-review" : "");
+    const inReview = ["Under review", "With Editor", "Final peer review", "Co-author revision"].includes(item.status);
+    badge.className = "badge" + (inReview ? " badge-review" : "");
     badge.textContent = item.status;
     meta.appendChild(badge);
   }
