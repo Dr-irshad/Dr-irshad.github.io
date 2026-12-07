@@ -156,6 +156,58 @@
       }
     },
     {
+      "id": "ring-fight",
+      "kind": "project",
+      "title": "Ring-Fight Vision: Markerless Pose Action Recognition",
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim"
+      ],
+      "venue": "Open-source project",
+      "status": "Pose action recognition",
+      "summary": "Labels punches and movement for up to two people in monocular video, using YOLO11 pose, a two-slot tracker, and an ST-GCN.",
+      "abstract": "Ring-Fight Vision is the public research excerpt for markerless 2D action recognition. Public YOLO11-Pose checkpoints supply COCO-17 joints. A two-slot tracker keeps an identity only while the box center drifts by at most 0.28 of the frame. Hip-centered, torso-scaled kinematics form a 7-channel graph, which a spatial-temporal graph convolutional network labels as jab, cross, hook, uppercut, guard, clinch, bob-and-weave, or neutral movement. A 2-layer LSTM is the sequence baseline. Trained weights and video are not in the repository. The README citation is a companion artifact for an ICCV 2027 submission, not an accepted paper. Commercial application code is not included.",
+      "image": "assets/papers/ring-skeleton.png",
+      "links": {
+        "code": "https://github.com/Dr-irshad/Ring-Fight-Vision"
+      }
+    },
+    {
+      "id": "modsense",
+      "kind": "project",
+      "title": "ModSense: Adaptive-Stride Edge Video Analytics",
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim"
+      ],
+      "venue": "Open-source project",
+      "status": "Edge video analytics",
+      "summary": "Keeps up to 24 camera lanes on one local box. A stride scheduler, a 3-frame check, and a kinematic fall rule store labels only, after head pixels are masked.",
+      "abstract": "ModSense is an air-gapped edge video pipeline. As more lanes are active, the stride grows, up to 8, so not every frame reaches a detector slot. An incident is written only after 3 consecutive positive stride ticks. The fall check is a state machine on the hip and shoulder, not a class name. Face and head joints are masked before a frame can be logged, and the on-premises database stores the label rather than the pixels. The repository does not ship weights, site recordings, or stream credentials. A manuscript is under preparation for IEEE Transactions on Artificial Intelligence.",
+      "image": "assets/papers/modsense-logo.png",
+      "links": {
+        "code": "https://github.com/Dr-irshad/ModSense-portfolio"
+      }
+    },
+    {
+      "id": "brain-tumor",
+      "kind": "project",
+      "title": "Spatially Grounded Brain Tumor Analysis with YOLO-Attention and ModVoxel",
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim",
+        "Umar Farooq",
+        "Sami Haider",
+        "Noman Sohail",
+        "Baig Faisal Nouman"
+      ],
+      "venue": "Biomedical Signal Processing and Control",
+      "status": "Under review",
+      "summary": "Detects and segments brain tumors on MRI with YOLO-Attention and a four-backbone ensemble, then drafts a report checked against the box, the volume, and a confidence threshold.",
+      "abstract": "This repository is the reference implementation of a manuscript under review at Biomedical Signal Processing and Control. MRI slices are resampled and passed through a YOLO-Attention detector and a weighted segmentation ensemble (EfficientNet-B3, Inception-ResNet, ResNet, and DenseNet). ModVoxel-7B drafts a report that is checked against the detection box, the segmented volume, and a confidence threshold. The manuscript reports 97.70% top-1 classification accuracy and a volumetric Dice score of 0.905. Outputs are a research reference, not a diagnosis.",
+      "image": "assets/papers/brain-data.png",
+      "links": {
+        "code": "https://github.com/Dr-irshad/Spatially-Grounded-Brain-Tumor-Analysis-with-YOLO-Attention-ModVoxel-LLM"
+      }
+    },
+    {
       "id": "sentinelcare",
       "kind": "project",
       "title": "SentinelCare: Advanced AI Fall Detection System",
