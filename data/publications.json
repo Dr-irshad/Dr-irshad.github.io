@@ -45,30 +45,6 @@
       }
     },
     {
-      "id": "luminous-flux",
-      "kind": "publication",
-      "authors": [
-        "Irshad, M.",
-        "Liu, W.",
-        "Arshad, J.",
-        "Sohail, M. N.",
-        "Murthy, A.",
-        "Khokhar, M.",
-        "Uba, M. M."
-      ],
-      "year": "2019",
-      "title": "A novel localization technique using luminous flux",
-      "venue": "Applied Sciences",
-      "volume": "9(23), 5027",
-      "publisher": "MDPI, Q2",
-      "citations": "51",
-      "role": "First author",
-      "image": "assets/papers/luminous-fig.png",
-      "links": {
-        "paper": "https://doi.org/10.3390/app9235027"
-      }
-    },
-    {
       "id": "camid",
       "kind": "publication",
       "authors": [
@@ -86,29 +62,6 @@
       "image": "assets/papers/camid-fig.jpg",
       "links": {
         "paper": "https://doi.org/10.1016/j.fsidi.2023.301616"
-      }
-    },
-    {
-      "id": "diabetes",
-      "kind": "publication",
-      "authors": [
-        "Sohail, M. N.",
-        "Ren, J.",
-        "Uba, M. M.",
-        "Irshad, M.",
-        "Iqbal, W.",
-        "Arshad, J.",
-        "John, A. V."
-      ],
-      "year": "2019",
-      "title": "A hybrid forecast cost benefit classification of diabetes mellitus prevalence based on epidemiological study on real-life patient's data",
-      "venue": "Scientific Reports",
-      "volume": "9, 10103",
-      "publisher": "Springer Nature, Q1",
-      "role": "Co-author, Yanshan University",
-      "image": "assets/papers/diabetes-fig.jpg",
-      "links": {
-        "paper": "https://doi.org/10.1038/s41598-019-46631-9"
       }
     },
     {
@@ -153,6 +106,53 @@
       "image": "assets/papers/cogent-fig.jpg",
       "links": {
         "paper": "https://doi.org/10.1007/s11277-019-06631-4"
+      }
+    },
+    {
+      "id": "luminous-flux",
+      "kind": "publication",
+      "authors": [
+        "Irshad, M.",
+        "Liu, W.",
+        "Arshad, J.",
+        "Sohail, M. N.",
+        "Murthy, A.",
+        "Khokhar, M.",
+        "Uba, M. M."
+      ],
+      "year": "2019",
+      "title": "A novel localization technique using luminous flux",
+      "venue": "Applied Sciences",
+      "volume": "9(23), 5027",
+      "publisher": "MDPI, Q2",
+      "citations": "51",
+      "role": "First author",
+      "image": "assets/papers/luminous-fig.png",
+      "links": {
+        "paper": "https://doi.org/10.3390/app9235027"
+      }
+    },
+    {
+      "id": "diabetes",
+      "kind": "publication",
+      "authors": [
+        "Sohail, M. N.",
+        "Ren, J.",
+        "Uba, M. M.",
+        "Irshad, M.",
+        "Iqbal, W.",
+        "Arshad, J.",
+        "John, A. V."
+      ],
+      "year": "2019",
+      "title": "A hybrid forecast cost benefit classification of diabetes mellitus prevalence based on epidemiological study on real-life patient's data",
+      "venue": "Scientific Reports",
+      "volume": "9, 10103",
+      "publisher": "Springer Nature, Q1",
+      "role": "Co-author, Yanshan University",
+      "image": "assets/papers/diabetes-fig.jpg",
+      "links": {
+        "paper": "https://doi.org/10.1038/s41598-019-46631-9"
       }
     },
     {
