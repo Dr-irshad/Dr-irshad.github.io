@@ -118,18 +118,33 @@ h3,
 .nav {
   display: flex;
   align-items: center;
-  gap: 0.65rem;
-  min-height: var(--header-h);
+  justify-content: space-between;
+  width: min(1140px, 100%);
+  max-width: 1140px;
+  height: 64px;
+  min-height: 64px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.nav a,
+.brand {
+  white-space: nowrap;
 }
 
 .brand {
-  margin-right: auto;
   color: var(--ink);
   font-weight: 700;
   font-size: 0.95rem;
   letter-spacing: -0.02em;
   text-decoration: none;
-  white-space: nowrap;
+  flex: none;
+}
+
+.nav-cluster {
+  display: flex;
+  align-items: center;
+  flex: none;
 }
 
 .brand:hover {
@@ -138,7 +153,9 @@ h3,
 
 .nav-links {
   display: flex;
-  gap: 0.15rem;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 20px;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -147,10 +164,12 @@ h3,
 .nav-links a {
   color: var(--muted);
   text-decoration: none;
-  font-size: 0.86rem;
+  font-size: 0.9rem;
   font-weight: 500;
-  padding: 0.4rem 0.55rem;
+  line-height: 1;
+  padding: 0.35rem 0;
   border-radius: 999px;
+  white-space: nowrap;
 }
 
 .nav-links a:hover,
@@ -164,6 +183,7 @@ h3,
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  flex: none;
   width: 2.4rem;
   height: 2.4rem;
   border: 1px solid var(--line);
@@ -171,6 +191,10 @@ h3,
   background: var(--surface);
   color: var(--ink);
   cursor: pointer;
+}
+
+.theme-toggle {
+  margin-left: 12px;
 }
 
 .theme-toggle svg,
@@ -230,27 +254,19 @@ html[data-theme="dark"] .hero {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 220px 1fr;
+  grid-template-columns: 240px 1fr;
   gap: 2rem;
   align-items: start;
 }
 
-.portrait-ring {
-  width: 220px;
-  height: 220px;
-  padding: 4px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #22d3ee, #6d28d9);
-}
-
 .portrait {
   width: 100%;
-  height: 100%;
-  aspect-ratio: 1;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: center 18%;
-  border-radius: 50%;
-  border: 4px solid var(--card);
+  object-position: center center;
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  box-shadow: 0 0 0 5px var(--surface);
 }
 
 h1 {
@@ -822,7 +838,18 @@ h1 {
   color: #042f2e;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1140px) and (min-width: 901px) {
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a,
+  .brand {
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 900px) {
   .nav-toggle {
     display: inline-flex;
   }
@@ -858,10 +885,8 @@ h1 {
     grid-template-columns: 1fr;
   }
 
-  .portrait-ring {
-    width: min(220px, 72%);
-    height: auto;
-    aspect-ratio: 1;
+  .portrait {
+    width: min(240px, 72%);
   }
 
   .course-grid {
