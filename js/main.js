@@ -151,6 +151,7 @@ function renderPublications() {
   }
 
   let currentKind = "";
+  let publicationNumber = 0;
   visible.forEach((item) => {
     if (state.filter === "all" && item.kind !== currentKind) {
       currentKind = item.kind;
@@ -159,11 +160,12 @@ function renderPublications() {
       label.textContent = item.kind === "publication" ? "Publications" : "Projects";
       listEl.appendChild(label);
     }
-    listEl.appendChild(renderCard(item));
+    if (item.kind === "publication") publicationNumber += 1;
+    listEl.appendChild(renderCard(item, publicationNumber));
   });
 }
 
-function renderCard(item) {
+function renderCard(item, publicationNumber) {
   const article = document.createElement("article");
   article.className = "pub";
   article.id = item.id;
@@ -187,6 +189,15 @@ function renderCard(item) {
   }
 
   const body = document.createElement("div");
+  if (item.kind === "publication") {
+    const citation = document.createElement("p");
+    citation.className = "citation";
+    citation.innerHTML = `<span class="cite-num">${publicationNumber}.</span> ${citationHtml(item)}`;
+    body.append(citation);
+    article.append(body);
+    return article;
+  }
+
   const title = document.createElement("h3");
   title.className = "pub-title";
   title.textContent = item.title;
@@ -240,6 +251,34 @@ function addLink(container, href, label) {
   link.rel = "noopener noreferrer";
   link.textContent = label;
   container.appendChild(link);
+}
+
+function citationHtml(item) {
+  const authors = formatCiteAuthors(item.authors || []);
+  const title = `<em>${escapeHtml(item.title)}</em>`;
+  let tail;
+  if (item.book) {
+    tail = ` In <em>${escapeHtml(item.book)}</em> (${escapeHtml(item.pages || "")}). ${escapeHtml(item.publisher || "")}.`;
+  } else {
+    const volume = item.volume ? `, ${escapeHtml(item.volume)}` : "";
+    tail = ` <strong>${escapeHtml(item.venue || "")}</strong>${volume} (${escapeHtml(item.publisher || "")}).`;
+  }
+  const cites = item.citations ? ` ${escapeHtml(String(item.citations))} citations.` : "";
+  const paper = item.links && item.links.paper
+    ? ` <a href="${escapeHtml(item.links.paper)}" target="_blank" rel="noopener noreferrer">Link</a>.`
+    : "";
+  const role = item.role ? ` <em>(${escapeHtml(item.role)})</em>` : "";
+  return `${authors} (${escapeHtml(item.year || "")}). ${title}.${tail}${cites}${paper}${role}`;
+}
+
+function formatCiteAuthors(authors) {
+  const parts = authors.map((name) => {
+    const safe = escapeHtml(name);
+    return /irshad/i.test(name) ? `<strong>${safe}</strong>` : safe;
+  });
+  if (parts.length <= 1) return parts.join("");
+  if (authors[authors.length - 1] === "et al.") return parts.join(", ");
+  return `${parts.slice(0, -1).join(", ")}, & ${parts[parts.length - 1]}`;
 }
 
 function formatAuthors(authors) {

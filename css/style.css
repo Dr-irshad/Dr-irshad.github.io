@@ -584,6 +584,17 @@ h3 {
   object-position: center;
 }
 
+.citation {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.55;
+}
+
+.cite-num {
+  font-weight: 700;
+  margin-right: 0.25rem;
+}
+
 .pub-title {
   margin: 0;
   font-size: 1.05rem;

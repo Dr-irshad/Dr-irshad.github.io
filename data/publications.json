@@ -1,6 +1,125 @@
 {
   "items": [
     {
+      "id": "tft-lcd",
+      "kind": "publication",
+      "authors": [
+        "Irshad, M.",
+        "et al."
+      ],
+      "year": "2026",
+      "title": "An Annotation-Efficient Parallel Processing Framework for Robust Defect Detection in TFT-LCD Manufacturing",
+      "venue": "Results in Engineering",
+      "publisher": "Elsevier, Q1",
+      "role": "First author",
+      "links": {}
+    },
+    {
+      "id": "imgcat",
+      "kind": "publication",
+      "authors": [
+        "Irshad, M.",
+        "Law, N. F.",
+        "Loo, K. H.",
+        "Haider, S."
+      ],
+      "year": "2023",
+      "title": "IMGCAT: An approach to dismantle the anonymity of a source camera using correlative features and an integrated 1D convolutional neural network",
+      "venue": "Array",
+      "volume": "18, 100279",
+      "publisher": "Elsevier, Q1",
+      "role": "First author, Hong Kong Polytechnic University",
+      "image": "assets/papers/imgcat-fig.jpg",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.array.2023.100279"
+      }
+    },
+    {
+      "id": "luminous-flux",
+      "kind": "publication",
+      "authors": [
+        "Irshad, M.",
+        "Liu, W.",
+        "Arshad, J.",
+        "Sohail, M. N.",
+        "Murthy, A.",
+        "Khokhar, M.",
+        "Uba, M. M."
+      ],
+      "year": "2019",
+      "title": "A novel localization technique using luminous flux",
+      "venue": "Applied Sciences",
+      "volume": "9(23), 5027",
+      "publisher": "MDPI, Q2",
+      "citations": "51",
+      "role": "First author",
+      "image": "assets/papers/luminous-fig.png",
+      "links": {
+        "paper": "https://doi.org/10.3390/app9235027"
+      }
+    },
+    {
+      "id": "camid",
+      "kind": "publication",
+      "authors": [
+        "Irshad, M.",
+        "Liew, S. R. C.",
+        "Law, N. F.",
+        "Loo, K. H."
+      ],
+      "year": "2023",
+      "title": "CAMID: An assuasive approach to reveal source camera through inconspicuous evidence",
+      "venue": "Forensic Science International: Digital Investigation",
+      "volume": "46, 301616",
+      "publisher": "Elsevier, Q3",
+      "role": "First author, Hong Kong Polytechnic University",
+      "image": "assets/papers/camid-fig.jpg",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.fsidi.2023.301616"
+      }
+    },
+    {
+      "id": "iot-chapter",
+      "kind": "publication",
+      "authors": [
+        "Murthy, A.",
+        "Irshad, M.",
+        "Noman, S. M.",
+        "Tang, X.",
+        "Hu, B.",
+        "Chen, S.",
+        "Khader, G."
+      ],
+      "year": "2022",
+      "title": "Internet of Things, a vision of digital twins and case studies",
+      "book": "IoT and Spacecraft Informatics",
+      "pages": "pp. 101–127",
+      "publisher": "Elsevier",
+      "role": "Second author, Hong Kong Polytechnic University",
+      "links": {}
+    },
+    {
+      "id": "cogent",
+      "kind": "publication",
+      "authors": [
+        "Irshad, M.",
+        "Liu, W.",
+        "Wang, L.",
+        "Khalil, M. U. R."
+      ],
+      "year": "2021",
+      "title": "Cogent machine learning algorithm for indoor and underwater localization using visible light spectrum",
+      "venue": "Wireless Personal Communications",
+      "volume": "116(2), 993–1008",
+      "publisher": "Springer, Q4",
+      "citations": "40",
+      "role": "First author",
+      "image": "assets/papers/cogent-fig.jpg",
+      "links": {
+        "paper": "https://doi.org/10.1007/s11277-019-06631-4"
+      }
+    },
+    {
       "id": "sentinelcare",
       "kind": "project",
       "title": "SentinelCare: Advanced AI Fall Detection System",
@@ -96,121 +215,6 @@
       "image": "assets/papers/bridge-arch.png",
       "links": {
         "code": "https://github.com/Dr-irshad/SmartBridge-Automated-Crack-Detection-Analysis"
-      }
-    },
-    {
-      "id": "modvoxel",
-      "kind": "publication",
-      "title": "Spatially-Grounded Narrative Synthesis: A Recursive YOLO-Attention and ModVoxel LLM Framework for Hallucination-Robust Brain Tumor Analysis",
-      "authors": [
-        "M. Irshad Ibrahim",
-        "U. Farooq"
-      ],
-      "venue": "IEEE Transactions on Artificial Intelligence",
-      "status": "Under review",
-      "year": "2026",
-      "summary": "Couples a YOLO-Attention detector and a volumetric segmentation ensemble with the ModVoxel clinical model so tumor reports stay tied to anatomy.",
-      "abstract": "The manuscript is an end-to-end framework for brain-tumor analysis. A YOLO detector with Shuffle Attention and Global Attention reached 97.70% detection recall on BRISC, GBM, and SARTAJ, 4.70 percentage points above the same detector without those blocks. A four-backbone segmentation ensemble reached a Dice similarity coefficient of 0.905. ModVoxel then drafts a clinical note under explicit anatomical constraints. On a 200-case blinded review the paper reports a 98.2% hallucination-suppression rate, BLEU of 0.92, and a clinical-relevance rating of 0.95. The combined system is specified for about 30 frames per second. Manuscript ID TAI-2026-Aug-A-01929, submitted August 2026.",
-      "image": "assets/papers/brain-data.png",
-      "links": {
-        "code": "https://github.com/Dr-irshad/Spatially-Grounded-Brain-Tumor-Analysis-with-YOLO-Attention-ModVoxel-LLM"
-      }
-    },
-    {
-      "id": "rt-defectnet",
-      "kind": "publication",
-      "title": "RT-DefectNet: An Intelligent Real-Time Framework for Surface Anomaly Detection in Industrial Systems",
-      "authors": [
-        "M. Irshad Ibrahim",
-        "Y. C. Jiang",
-        "H.-T. Luk",
-        "K. Chan",
-        "M. Huber"
-      ],
-      "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
-      "status": "Under review",
-      "year": "2026",
-      "summary": "A real-time surface-anomaly framework for factory inspection. The keyboard-inspection pilot in the manuscript is reported at 92% accuracy.",
-      "abstract": "RT-DefectNet is a real-time framework for surface anomalies on a manufacturing line. Dr. Ibrahim led the framework design and the YOLO-based detector. The manuscript's keyboard-inspection pilot is reported at 92% accuracy. Manuscript ID SMCA-25-04-1610, submitted April 2026.",
-      "links": {}
-    },
-    {
-      "id": "tft-lcd",
-      "kind": "publication",
-      "title": "An Annotation-Efficient Parallel Processing Framework for Robust Defect Detection in TFT-LCD Manufacturing",
-      "authors": [
-        "M. Irshad Ibrahim",
-        "et al."
-      ],
-      "venue": "Results in Engineering",
-      "status": "Under review",
-      "year": "2026",
-      "summary": "A semi-supervised anomaly pipeline for TFT-LCD panels that lowers the labeling burden and cuts false positives on the factory set.",
-      "abstract": "This manuscript describes a parallel, annotation-efficient detector for defects on TFT-LCD lines. Factory validation in the submission reached 89% accuracy and an 11% reduction in false positives against the baseline used in the study. The approach is aimed at lines where pixel-level labels are expensive. Manuscript ID RINENG-D-26-16882, submitted August 2026.",
-      "links": {}
-    },
-    {
-      "id": "camid",
-      "kind": "publication",
-      "title": "CAMID: An Assuasive Approach to Reveal the Source Camera through Inconspicuous Evidence",
-      "authors": [
-        "Muhammad Irshad",
-        "Sea Ran Cleon Liew",
-        "Ngai Fong Law",
-        "K. H. Loo"
-      ],
-      "venue": "Forensic Science International: Digital Investigation",
-      "status": "Published",
-      "year": "2023",
-      "summary": "A multi-signature model that names the source camera from weak sensor traces that remain after ordinary image editing.",
-      "abstract": "CAMID matches several inconspicuous camera signatures instead of relying on one noise residual. The goal is source attribution that still works after edits that weaken a classic PRNU correlation. The article was published in Forensic Science International: Digital Investigation in 2023 (DOI 10.1016/j.fsidi.2023.301616). It is part of the camera-identification work done with Ngai Fong Law and K. H. Loo at The Hong Kong Polytechnic University.",
-      "links": {
-        "paper": "https://doi.org/10.1016/j.fsidi.2023.301616",
-        "code": "https://github.com/Dr-irshad/Identifying-Source-Cameras-through-Digital-Image-Analysis"
-      }
-    },
-    {
-      "id": "luminous-flux",
-      "kind": "publication",
-      "title": "A Novel Localization Technique Using Luminous Flux",
-      "authors": [
-        "Muhammad Irshad",
-        "Wenyuan Liu",
-        "Jehangir Arshad",
-        "M. Noman Sohail",
-        "Aparna Murthy",
-        "Maryam Khokhar",
-        "M. Musa Uba"
-      ],
-      "venue": "Applied Sciences",
-      "status": "Published",
-      "year": "2019",
-      "summary": "Indoor positioning from visible-light signal strength. A dilution-of-precision term improves short-range accuracy, in the same setting as the doctoral thesis.",
-      "abstract": "The paper studies indoor localization over a visible-light channel. LED grids light a room, and position is estimated from received signal strength together with a positional dilution-of-precision term. On the simulated floor the authors report a 24% gain in short-range accuracy when that term is included. Published in Applied Sciences 9(23), 5027, 2019. Visible-light positioning is also the subject of the PhD thesis.",
-      "links": {
-        "paper": "https://doi.org/10.3390/app9235027"
-      }
-    },
-    {
-      "id": "iot-ids",
-      "kind": "publication",
-      "title": "An Intelligent IoT Intrusion Detection System Using HeInit-WGAN and SSO-BNMCNN Based Multivariate Feature Analysis",
-      "authors": [
-        "Jianbin Wu",
-        "Sami Ahmed Haider",
-        "Heejung Yu",
-        "Muhammad Irshad",
-        "Mukesh Soni",
-        "Mohit Kumar Bhadla",
-        "Yousaf Bin Zikria"
-      ],
-      "venue": "Engineering Applications of Artificial Intelligence",
-      "status": "Published",
-      "year": "2024",
-      "summary": "Detects intrusions in IoT traffic by pairing a Wasserstein generator with a neural classifier on multivariate features.",
-      "abstract": "The paper builds an intrusion detector for Internet-of-Things traffic. A HeInit Wasserstein GAN expands the training distribution, and an SSO-BNMCNN classifier scores multivariate features. Dr. Ibrahim is a co-author. Published in Engineering Applications of Artificial Intelligence, 2024 (DOI 10.1016/j.engappai.2023.107132).",
-      "links": {
-        "paper": "https://doi.org/10.1016/j.engappai.2023.107132"
       }
     }
   ]
