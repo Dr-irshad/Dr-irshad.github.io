@@ -4,15 +4,25 @@
       "id": "tft-lcd",
       "kind": "publication",
       "authors": [
-        "Irshad, M.",
-        "et al."
+        "Ibrahim, M. I.",
+        "Khanali, P.",
+        "Sajid, S.",
+        "Wanly, M.",
+        "Weber, S.",
+        "Drescher, B.",
+        "Liu, C.",
+        "Mahmud, A. A."
       ],
       "year": "2026",
-      "title": "An Annotation-Efficient Parallel Processing Framework for Robust Defect Detection in TFT-LCD Manufacturing",
+      "title": "An annotation-efficient parallel processing framework for robust defect detection in TFT-LCD manufacturing",
       "venue": "Results in Engineering",
+      "volume": "32, 113476",
       "publisher": "Elsevier, Q1",
-      "role": "First author",
-      "links": {}
+      "role": "Co-first author",
+      "image": "assets/papers/tft-lcd-fig.jpg",
+      "links": {
+        "paper": "https://doi.org/10.1016/j.rineng.2026.113476"
+      }
     },
     {
       "id": "imgcat",
@@ -79,24 +89,50 @@
       }
     },
     {
-      "id": "iot-chapter",
+      "id": "diabetes",
       "kind": "publication",
       "authors": [
-        "Murthy, A.",
+        "Sohail, M. N.",
+        "Ren, J.",
+        "Uba, M. M.",
         "Irshad, M.",
-        "Noman, S. M.",
-        "Tang, X.",
-        "Hu, B.",
-        "Chen, S.",
-        "Khader, G."
+        "Iqbal, W.",
+        "Arshad, J.",
+        "John, A. V."
       ],
-      "year": "2022",
-      "title": "Internet of Things, a vision of digital twins and case studies",
-      "book": "IoT and Spacecraft Informatics",
-      "pages": "pp. 101–127",
-      "publisher": "Elsevier",
-      "role": "Second author, Hong Kong Polytechnic University",
-      "links": {}
+      "year": "2019",
+      "title": "A hybrid forecast cost benefit classification of diabetes mellitus prevalence based on epidemiological study on real-life patient's data",
+      "venue": "Scientific Reports",
+      "volume": "9, 10103",
+      "publisher": "Springer Nature, Q1",
+      "role": "Co-author, Yanshan University",
+      "image": "assets/papers/diabetes-fig.jpg",
+      "links": {
+        "paper": "https://doi.org/10.1038/s41598-019-46631-9"
+      }
+    },
+    {
+      "id": "nlp-aggression",
+      "kind": "publication",
+      "authors": [
+        "Hu, B.",
+        "Ain, Q.",
+        "Irshad, M.",
+        "Malik, I.",
+        "Noman, S. M.",
+        "Patnaik, S.",
+        "Hu, L."
+      ],
+      "year": "2023",
+      "title": "An adaptive approach of natural language processing (NLP) to predict aggressive behavior of adults in educational institution",
+      "book": "Recent Trends in Educational Technology and Administration",
+      "pages": "pp. 63–72",
+      "publisher": "Springer",
+      "role": "Third author, Hong Kong Polytechnic University",
+      "image": "assets/papers/nlp-fig.jpg",
+      "links": {
+        "paper": "https://doi.org/10.1007/978-3-031-29016-9_7"
+      }
     },
     {
       "id": "cogent",

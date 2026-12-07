@@ -274,7 +274,7 @@ function citationHtml(item) {
 function formatCiteAuthors(authors) {
   const parts = authors.map((name) => {
     const safe = escapeHtml(name);
-    return /irshad/i.test(name) ? `<strong>${safe}</strong>` : safe;
+    return /irshad|ibrahim/i.test(name) ? `<strong>${safe}</strong>` : safe;
   });
   if (parts.length <= 1) return parts.join("");
   if (authors[authors.length - 1] === "et al.") return parts.join(", ");
@@ -285,7 +285,7 @@ function formatAuthors(authors) {
   return authors
     .map((name) => {
       const safe = escapeHtml(name);
-      return /irshad/i.test(name) ? `<strong>${safe}</strong>` : safe;
+      return /irshad|ibrahim/i.test(name) ? `<strong>${safe}</strong>` : safe;
     })
     .join(", ");
 }
