@@ -5,12 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dr Muhammad Irshad Ibrahim · AI and Computer Vision</title>
   <meta name="description" content="Academic homepage of Dr. Muhammad Irshad Ibrahim, applied computer vision and AI researcher in Hong Kong. Co-founder of Modgenix AI.">
-  <meta name="theme-color" content="#16324f">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:image" content="assets/profile.jpg">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <script>
+    try {
+      if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark";
+    } catch (error) {}
+  </script>
   <link rel="stylesheet" href="css/style.css">
   <script type="application/ld+json">
   {
@@ -45,6 +50,9 @@
   <header class="site-header">
     <nav class="nav wrap" aria-label="Primary">
       <a class="brand" href="#top">Dr Muhammad Irshad Ibrahim</a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 14.5A8.5 8.5 0 0 1 9.5 3 7 7 0 1 0 21 14.5z"/></svg>
+      </button>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
         <span></span>
       </button>
@@ -65,12 +73,14 @@
         <img class="portrait" src="assets/profile.jpg" alt="Portrait of Dr Muhammad Irshad Ibrahim">
         <div>
           <h1>Dr Muhammad Irshad Ibrahim</h1>
-          <p class="hero-role">Senior AI Data Scientist and applied computer vision researcher</p>
-          <p class="affiliation">Wisio Technology Limited, Hong Kong · Co-founder, Modgenix AI</p>
+          <div class="role-pills">
+            <span class="role-pill">Senior AI Data Scientist · Wisio</span>
+            <span class="role-pill role-pill-industry">Co-founder · Modgenix AI</span>
+          </div>
           <ul class="metrics">
-            <li>800+ citations</li>
+            <li>800+ Citations</li>
             <li>h-index 18</li>
-            <li>40+ publications</li>
+            <li>40+ Publications</li>
           </ul>
           <p class="metric-note">Citation figures as listed on the 2026 curriculum vitae. A full list is on Google Scholar.</p>
           <ul class="social">
@@ -109,7 +119,7 @@
               <li><time datetime="2026-12">2026.12</time><span>Manuscript <em>RT-DefectNet</em> is undergoing co-author revision prior to submission to an IEEE Transactions journal.</span></li>
               <li><time datetime="2026-12">2026.12</time><span>Preparing <em>ModSense: Adaptive-Stride Multi-Stream Orchestration and Hybrid Neuro-Symbolic Verification</em> for IEEE Transactions on Artificial Intelligence (2027).</span></li>
               <li><time datetime="2026-10">2026.10</time><span>Annotation-efficient TFT-LCD defect detection published in Results in Engineering.</span></li>
-              <li><time datetime="2026-04">2026.04</time><span>RT-DefectNet submitted to IEEE Transactions on Systems, Man, and Cybernetics: Systems.</span></li>
+              <li><time datetime="2026-01">2026.01</time><span>Appointed Handling Editor, Frontiers in Robotics and AI.</span></li>
               <li><time datetime="2025-12">2025.12</time><span>Joined Wisio Technology Limited as Senior AI Data Scientist, and Minhaj University as adjunct faculty.</span></li>
               <li><time datetime="2025-03">2025.03</time><span>Co-founded Modgenix AI. InnoGuard, the industrial-safety line, is supported by Hong Kong Science and Technology Park.</span></li>
               <li><time datetime="2025-01">2025</time><span>Editorial board, International Journal of Applied Pattern Recognition. Guest editor, Sensors (MDPI).</span></li>
@@ -199,6 +209,11 @@
         <div class="startup-grid">
           <article class="card">
             <h3>Modgenix AI</h3>
+            <div class="badge-row">
+              <span class="badge badge-industry">Co-founder</span>
+              <span class="badge badge-industry">RevoCare</span>
+              <span class="badge badge-industry">HKSTP · InnoGuard</span>
+            </div>
             <p>Co-founder. Modgenix builds applied AI for healthcare and industrial safety. RevoCare is the chronic-care wearable line, developed in connection with The Hong Kong Polytechnic University. InnoGuard is the factory-safety line, incubated with support from the Hong Kong Science and Technology Park.</p>
             <p class="card-links">
               <a href="http://modgenix.com/" target="_blank" rel="noopener noreferrer">modgenix.com</a>
@@ -207,6 +222,11 @@
           </article>
           <article class="card">
             <h3>ModSense</h3>
+            <div class="badge-row">
+              <span class="badge badge-industry">&lt; 10 ms</span>
+              <span class="badge badge-industry">24 CCTV streams</span>
+              <span class="badge badge-industry">HK PDPO</span>
+            </div>
             <p>An on-premises computer-vision engine for existing CCTV. It is designed for up to 24 streams, with inference under 10&nbsp;ms, local evidence logging, and no dependence on a public cloud, in line with the Hong Kong PDPO.</p>
           </article>
         </div>
@@ -269,11 +289,15 @@
     <section class="section" id="projects">
       <div class="wrap">
         <h2>Projects &amp; Publications</h2>
-        <p class="lede">Publications are listed first, newest year first, in citation form, with your name in bold. A figure is shown only when it comes from the paper. Projects follow below. The full record is on <a href="https://scholar.google.com/citations?user=FRQIUUgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>.</p>
+        <p class="lede">Publications are listed first, newest year first. A figure is shown only when it comes from the paper or repository. The full record is on <a href="https://scholar.google.com/citations?user=FRQIUUgAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a>.</p>
         <div class="filters" role="group" aria-label="Filter projects and publications">
           <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">All</button>
-          <button class="filter" type="button" data-filter="project" aria-pressed="false">Projects</button>
           <button class="filter" type="button" data-filter="publication" aria-pressed="false">Publications</button>
+          <button class="filter" type="button" data-filter="under-review" aria-pressed="false">Under Review</button>
+          <button class="filter" type="button" data-filter="project" aria-pressed="false">Projects</button>
+          <button class="filter" type="button" data-filter="medical" aria-pressed="false">Medical Imaging</button>
+          <button class="filter" type="button" data-filter="industrial" aria-pressed="false">Industrial Vision</button>
+          <button class="filter" type="button" data-filter="forensics" aria-pressed="false">Digital Forensics</button>
         </div>
         <div id="publication-list" class="pub-list" aria-live="polite">
           <p class="empty">Loading projects and publications…</p>
@@ -361,6 +385,10 @@
       <h3 id="abstract-title"></h3>
       <p class="authors" id="abstract-authors"></p>
       <p class="modal-body" id="abstract-body"></p>
+      <pre class="bibtex" id="bibtex-block"></pre>
+      <div class="modal-actions">
+        <button class="copy-bibtex" id="copy-bibtex" type="button">Copy BibTeX</button>
+      </div>
     </div>
   </div>
 

@@ -22,7 +22,10 @@
       "image": "assets/papers/tft-lcd-fig.jpg",
       "links": {
         "paper": "https://doi.org/10.1016/j.rineng.2026.113476"
-      }
+      },
+      "topics": [
+        "industrial"
+      ]
     },
     {
       "id": "imgcat",
@@ -42,7 +45,10 @@
       "image": "assets/papers/imgcat-fig.jpg",
       "links": {
         "paper": "https://doi.org/10.1016/j.array.2023.100279"
-      }
+      },
+      "topics": [
+        "forensics"
+      ]
     },
     {
       "id": "camid",
@@ -62,7 +68,10 @@
       "image": "assets/papers/camid-fig.jpg",
       "links": {
         "paper": "https://doi.org/10.1016/j.fsidi.2023.301616"
-      }
+      },
+      "topics": [
+        "forensics"
+      ]
     },
     {
       "id": "nlp-aggression",
@@ -153,7 +162,10 @@
       "image": "assets/papers/diabetes-fig.jpg",
       "links": {
         "paper": "https://doi.org/10.1038/s41598-019-46631-9"
-      }
+      },
+      "topics": [
+        "medical"
+      ]
     },
     {
       "id": "pcbguard",
@@ -170,7 +182,10 @@
       "image": "assets/papers/pcb-arch.jpg",
       "links": {
         "code": "https://github.com/Dr-irshad/PCBGuard-AI-Powered-PCB-Defect-Detection-and-Analysis"
-      }
+      },
+      "topics": [
+        "industrial"
+      ]
     },
     {
       "id": "smartbridge",
@@ -187,7 +202,10 @@
       "image": "assets/papers/bridge-arch.png",
       "links": {
         "code": "https://github.com/Dr-irshad/SmartBridge-Automated-Crack-Detection-Analysis"
-      }
+      },
+      "topics": [
+        "industrial"
+      ]
     },
     {
       "id": "ring-fight",
@@ -219,7 +237,10 @@
       "image": "assets/papers/modsense-logo.png",
       "links": {
         "code": "https://github.com/Dr-irshad/ModSense-portfolio"
-      }
+      },
+      "topics": [
+        "industrial"
+      ]
     },
     {
       "id": "brain-tumor",
@@ -239,7 +260,10 @@
       "image": "assets/papers/brain-data.png",
       "links": {
         "code": "https://github.com/Dr-irshad/Spatially-Grounded-Brain-Tumor-Analysis-with-YOLO-Attention-ModVoxel-LLM"
-      }
+      },
+      "topics": [
+        "medical"
+      ]
     },
     {
       "id": "sentinelcare",
@@ -255,7 +279,10 @@
       "image": "assets/papers/sentinel-pose.png",
       "links": {
         "code": "https://github.com/Dr-irshad/SentinelCare-Advanced-AI-Fall-Detection-System"
-      }
+      },
+      "topics": [
+        "medical"
+      ]
     },
     {
       "id": "smart-ppe",
@@ -271,7 +298,10 @@
       "image": "assets/papers/ppe-arch.png",
       "links": {
         "code": "https://github.com/Dr-irshad/Smart-PPE-Detection-AI-Based-Segmentation-for-Construction-Worker-Safety"
-      }
+      },
+      "topics": [
+        "industrial"
+      ]
     },
     {
       "id": "source-cameras",
@@ -288,7 +318,10 @@
       "links": {
         "paper": "https://doi.org/10.1016/j.fsidi.2023.301616",
         "code": "https://github.com/Dr-irshad/Identifying-Source-Cameras-through-Digital-Image-Analysis"
-      }
+      },
+      "topics": [
+        "forensics"
+      ]
     },
     {
       "id": "nephroscan",
@@ -303,7 +336,10 @@
       "abstract": "NephroScan is a computer-vision aid for kidney studies. The public repository describes a YOLO segmentation pipeline, trained with TensorFlow and Keras, that marks tumors, cysts, and stones on ultrasound, CT, and MRI. It is built for real-time review alongside a clinician, not as a standalone diagnosis. In the FLAIR prototype, a U-Net model on kidney CT reached 94% accuracy and improved detection recall by 12% over the conventional baseline used in that pilot.",
       "links": {
         "code": "https://github.com/Dr-irshad/NephroScan-AI-Powered-Kidney-Disease-Diagnosis"
-      }
+      },
+      "topics": [
+        "medical"
+      ]
     },
     {
       "id": "stroke-sketch",
@@ -329,7 +365,10 @@
       "status": "Co-author revision",
       "year": "2026",
       "summary": "The manuscript is with co-authors for revision before submission to an IEEE Transactions journal.",
-      "abstract": "RT-DefectNet is undergoing co-author revision prior to submission to an IEEE Transactions journal."
+      "abstract": "RT-DefectNet is undergoing co-author revision prior to submission to an IEEE Transactions journal.",
+      "topics": [
+        "industrial"
+      ]
     }
   ]
 }
