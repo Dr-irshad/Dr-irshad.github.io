@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
-  <rect width="640" height="440" fill="#e7eef5"/>
-  <rect x="150" y="80" width="340" height="220" rx="10" fill="#16324f"/>
-  <rect x="172" y="102" width="296" height="176" fill="#d7e4f2"/>
-  <circle cx="390" cy="160" r="14" fill="#c4492c"/>
-  <text x="48" y="390" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#16324f">TFT-LCD inspection</text>
-</svg>

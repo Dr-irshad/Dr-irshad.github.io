@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
-  <rect width="640" height="440" fill="#e7eef5"/>
-  <path d="M230 240c0-90 50-150 110-150s100 50 90 140c-8 70-40 120-90 120s-110-40-110-110z" fill="none" stroke="#16324f" stroke-width="8"/>
-  <path d="M320 110 v180 M250 200 h140" stroke="#1f4e79" stroke-width="4" opacity="0.7"/>
-  <circle cx="360" cy="190" r="16" fill="#c4492c"/>
-  <text x="48" y="390" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#16324f">Brain tumor analysis</text>
-</svg>

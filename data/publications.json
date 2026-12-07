@@ -1,72 +1,33 @@
 {
   "items": [
     {
-      "id": "nephroscan",
-      "kind": "project",
-      "title": "NephroScan: AI-Powered Kidney Disease Diagnosis",
-      "authors": ["Irshad Ibrahim"],
-      "venue": "Open-source project",
-      "status": "Medical imaging",
-      "summary": "Reads kidney ultrasound, CT, and MRI for tumors, cysts, and stones so clinicians can review suspected disease earlier and track it over time.",
-      "abstract": "NephroScan is a computer-vision aid for kidney studies. The public repository describes a YOLO segmentation pipeline, trained with TensorFlow and Keras, that marks tumors, cysts, and stones on ultrasound, CT, and MRI. It is built for real-time review alongside a clinician, not as a standalone diagnosis. In the FLAIR prototype, a U-Net model on kidney CT reached 94% accuracy and improved detection recall by 12% over the conventional baseline used in that pilot.",
-      "image": "assets/papers/nephroscan.svg",
-      "links": {
-        "code": "https://github.com/Dr-irshad/NephroScan-AI-Powered-Kidney-Disease-Diagnosis"
-      }
-    },
-    {
-      "id": "pcbguard",
-      "kind": "project",
-      "title": "PCBGuard: AI-Powered PCB Defect Detection and Analysis",
-      "authors": ["Irshad Ibrahim", "Umar Farooq"],
-      "venue": "Open-source project",
-      "status": "Industrial inspection",
-      "summary": "Detects mouse bites, spurs, missing holes, shorts, open circuits, and spurious copper on printed circuit boards with YOLO and comparative detectors.",
-      "abstract": "PCBGuard classifies six printed-circuit defect types: mouse bite, spur, missing hole, short, open circuit, and spurious copper. The repository compares YOLOv8, YOLOv5, Faster R-CNN, and EfficientNet on an augmented board set. The result table lists YOLOv8 at 0.94 precision, 0.92 recall, and 0.93 F1. The work was developed with Umar Farooq. A related manufacturing study, RT-DefectNet, is under review at IEEE Transactions on Systems, Man, and Cybernetics: Systems.",
-      "image": "assets/papers/pcbguard.svg",
-      "links": {
-        "code": "https://github.com/Dr-irshad/PCBGuard-AI-Powered-PCB-Defect-Detection-and-Analysis"
-      }
-    },
-    {
       "id": "sentinelcare",
       "kind": "project",
       "title": "SentinelCare: Advanced AI Fall Detection System",
-      "authors": ["Irshad Ibrahim"],
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim"
+      ],
       "venue": "Open-source project",
       "status": "Healthcare safety",
       "summary": "Detects falls from body pose, using skeletal keypoints rather than stored raw video, and can alert caregivers from an edge device.",
       "abstract": "SentinelCare watches for falls in hospitals, care homes, and smart-surveillance settings. Pose estimators such as MediaPipe, BlazePose, or OpenPose produce skeletal keypoints, and a classifier decides whether the motion is a fall. Alerts can go out by email, SMS, or MQTT. The design targets Raspberry Pi and NVIDIA Jetson as well as a server. In the FLAIR prototype, an OpenCV and lightweight-CNN pipeline reached 93% precision and a 10% reliability gain on the safety-critical test used there. The public repository documents the architecture; proprietary FLAIR training code is not included.",
-      "image": "assets/papers/sentinelcare.svg",
+      "image": "assets/papers/sentinel-pose.png",
       "links": {
         "code": "https://github.com/Dr-irshad/SentinelCare-Advanced-AI-Fall-Detection-System"
-      }
-    },
-    {
-      "id": "smartbridge",
-      "kind": "project",
-      "title": "SmartBridge: Automated Crack Detection Analysis",
-      "authors": ["Irshad Ibrahim"],
-      "venue": "Open-source project",
-      "status": "Structural inspection",
-      "year": "2025",
-      "summary": "Finds cracks on bridges with a YOLO detector and multi-agent reinforcement learning, aimed at drone and embedded-GPU inspection.",
-      "abstract": "SmartBridge is a structural-health workflow for bridges and similar concrete surfaces. A YOLO detector proposes crack regions, and multi-agent reinforcement learning is used to cut false alarms and assemble a maintenance report. The stack is meant for drones and edge GPUs, with ONNX and TensorRT export. At FLAIR, a DeepLab crack pipeline improved inference speed by about 15% after pruning and TensorRT optimization. The repository reports a separate evaluation at about 94% precision and 95% mAP@0.5 on its curated bridge-surface set.",
-      "image": "assets/papers/smartbridge.svg",
-      "links": {
-        "code": "https://github.com/Dr-irshad/SmartBridge-Automated-Crack-Detection-Analysis"
       }
     },
     {
       "id": "smart-ppe",
       "kind": "project",
       "title": "Smart-PPE Detection: AI-Based Segmentation for Construction Worker Safety",
-      "authors": ["Irshad Ibrahim"],
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim"
+      ],
       "venue": "Open-source project",
       "status": "Worker safety",
       "summary": "Segments personal protective equipment on construction sites so helmets, vests, and related gear can be checked from camera views.",
       "abstract": "Smart-PPE Detection uses instance segmentation to see whether people on a site are wearing the required protective equipment. The FLAIR system was built with Mask R-CNN. On that deployment it reached 91% accuracy and ran about 13% faster than the previous detector used for the same check. The repository is the public record of the segmentation approach for construction-safety imagery.",
-      "image": "assets/papers/smart-ppe.svg",
+      "image": "assets/papers/ppe-arch.png",
       "links": {
         "code": "https://github.com/Dr-irshad/Smart-PPE-Detection-AI-Based-Segmentation-for-Construction-Worker-Safety"
       }
@@ -75,29 +36,82 @@
       "id": "source-cameras",
       "kind": "project",
       "title": "Identifying Source Cameras through Digital Image Analysis",
-      "authors": ["Irshad Ibrahim"],
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim"
+      ],
       "venue": "Open-source project",
       "status": "Digital forensics",
       "year": "2023",
       "summary": "Attributes a photograph to its camera from sensor pattern noise, and localizes tampering, using the IMGCAT and CAMID models.",
       "abstract": "This line of work, carried out at The Hong Kong Polytechnic University, reads photo-response non-uniformity and related sensor traces to name the camera behind an image. IMGCAT pulls features from PRNU block grids with a 1D convolutional network. CAMID matches several weak signatures at once, which holds up better when an editor has damaged a single noise residual. On the benchmarks reported for that project, multi-class camera profiling reached 96% accuracy, and pixel-level tampering localization reached 89% precision. The peer-reviewed CAMID article appeared in Forensic Science International: Digital Investigation (2023). A companion chapter, CamCarv, studies the same problem after seam carving (Springer, DOI 10.1007/978-3-031-23480-4_2).",
-      "image": "assets/papers/source-camera.svg",
       "links": {
         "paper": "https://doi.org/10.1016/j.fsidi.2023.301616",
         "code": "https://github.com/Dr-irshad/Identifying-Source-Cameras-through-Digital-Image-Analysis"
       }
     },
     {
+      "id": "nephroscan",
+      "kind": "project",
+      "title": "NephroScan: AI-Powered Kidney Disease Diagnosis",
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim"
+      ],
+      "venue": "Open-source project",
+      "status": "Medical imaging",
+      "summary": "Reads kidney ultrasound, CT, and MRI for tumors, cysts, and stones so clinicians can review suspected disease earlier and track it over time.",
+      "abstract": "NephroScan is a computer-vision aid for kidney studies. The public repository describes a YOLO segmentation pipeline, trained with TensorFlow and Keras, that marks tumors, cysts, and stones on ultrasound, CT, and MRI. It is built for real-time review alongside a clinician, not as a standalone diagnosis. In the FLAIR prototype, a U-Net model on kidney CT reached 94% accuracy and improved detection recall by 12% over the conventional baseline used in that pilot.",
+      "links": {
+        "code": "https://github.com/Dr-irshad/NephroScan-AI-Powered-Kidney-Disease-Diagnosis"
+      }
+    },
+    {
+      "id": "pcbguard",
+      "kind": "project",
+      "title": "PCBGuard: AI-Powered PCB Defect Detection and Analysis",
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim",
+        "Umar Farooq"
+      ],
+      "venue": "Open-source project",
+      "status": "Industrial inspection",
+      "summary": "Detects mouse bites, spurs, missing holes, shorts, open circuits, and spurious copper on printed circuit boards with YOLO and comparative detectors.",
+      "abstract": "PCBGuard classifies six printed-circuit defect types: mouse bite, spur, missing hole, short, open circuit, and spurious copper. The repository compares YOLOv8, YOLOv5, Faster R-CNN, and EfficientNet on an augmented board set. The result table lists YOLOv8 at 0.94 precision, 0.92 recall, and 0.93 F1. The work was developed with Umar Farooq. A related manufacturing study, RT-DefectNet, is under review at IEEE Transactions on Systems, Man, and Cybernetics: Systems.",
+      "image": "assets/papers/pcb-arch.jpg",
+      "links": {
+        "code": "https://github.com/Dr-irshad/PCBGuard-AI-Powered-PCB-Defect-Detection-and-Analysis"
+      }
+    },
+    {
+      "id": "smartbridge",
+      "kind": "project",
+      "title": "SmartBridge: Automated Crack Detection Analysis",
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim"
+      ],
+      "venue": "Open-source project",
+      "status": "Structural inspection",
+      "year": "2025",
+      "summary": "Finds cracks on bridges with a YOLO detector and multi-agent reinforcement learning, aimed at drone and embedded-GPU inspection.",
+      "abstract": "SmartBridge is a structural-health workflow for bridges and similar concrete surfaces. A YOLO detector proposes crack regions, and multi-agent reinforcement learning is used to cut false alarms and assemble a maintenance report. The stack is meant for drones and edge GPUs, with ONNX and TensorRT export. At FLAIR, a DeepLab crack pipeline improved inference speed by about 15% after pruning and TensorRT optimization. The repository reports a separate evaluation at about 94% precision and 95% mAP@0.5 on its curated bridge-surface set.",
+      "image": "assets/papers/bridge-arch.png",
+      "links": {
+        "code": "https://github.com/Dr-irshad/SmartBridge-Automated-Crack-Detection-Analysis"
+      }
+    },
+    {
       "id": "modvoxel",
       "kind": "publication",
       "title": "Spatially-Grounded Narrative Synthesis: A Recursive YOLO-Attention and ModVoxel LLM Framework for Hallucination-Robust Brain Tumor Analysis",
-      "authors": ["M. Irshad Ibrahim", "U. Farooq"],
+      "authors": [
+        "M. Irshad Ibrahim",
+        "U. Farooq"
+      ],
       "venue": "IEEE Transactions on Artificial Intelligence",
       "status": "Under review",
       "year": "2026",
       "summary": "Couples a YOLO-Attention detector and a volumetric segmentation ensemble with the ModVoxel clinical model so tumor reports stay tied to anatomy.",
       "abstract": "The manuscript is an end-to-end framework for brain-tumor analysis. A YOLO detector with Shuffle Attention and Global Attention reached 97.70% detection recall on BRISC, GBM, and SARTAJ, 4.70 percentage points above the same detector without those blocks. A four-backbone segmentation ensemble reached a Dice similarity coefficient of 0.905. ModVoxel then drafts a clinical note under explicit anatomical constraints. On a 200-case blinded review the paper reports a 98.2% hallucination-suppression rate, BLEU of 0.92, and a clinical-relevance rating of 0.95. The combined system is specified for about 30 frames per second. Manuscript ID TAI-2026-Aug-A-01929, submitted August 2026.",
-      "image": "assets/papers/brain-tumor.svg",
+      "image": "assets/papers/brain-data.png",
       "links": {
         "code": "https://github.com/Dr-irshad/Spatially-Grounded-Brain-Tumor-Analysis-with-YOLO-Attention-ModVoxel-LLM"
       }
@@ -106,39 +120,50 @@
       "id": "rt-defectnet",
       "kind": "publication",
       "title": "RT-DefectNet: An Intelligent Real-Time Framework for Surface Anomaly Detection in Industrial Systems",
-      "authors": ["M. Irshad Ibrahim", "Y. C. Jiang", "H.-T. Luk", "K. Chan", "M. Huber"],
+      "authors": [
+        "M. Irshad Ibrahim",
+        "Y. C. Jiang",
+        "H.-T. Luk",
+        "K. Chan",
+        "M. Huber"
+      ],
       "venue": "IEEE Transactions on Systems, Man, and Cybernetics: Systems",
       "status": "Under review",
       "year": "2026",
       "summary": "A real-time surface-anomaly framework for factory inspection. The keyboard-inspection pilot in the manuscript is reported at 92% accuracy.",
       "abstract": "RT-DefectNet is a real-time framework for surface anomalies on a manufacturing line. Dr. Ibrahim led the framework design and the YOLO-based detector. The manuscript's keyboard-inspection pilot is reported at 92% accuracy. Manuscript ID SMCA-25-04-1610, submitted April 2026.",
-      "image": "assets/papers/rt-defectnet.svg",
       "links": {}
     },
     {
       "id": "tft-lcd",
       "kind": "publication",
       "title": "An Annotation-Efficient Parallel Processing Framework for Robust Defect Detection in TFT-LCD Manufacturing",
-      "authors": ["M. Irshad Ibrahim", "et al."],
+      "authors": [
+        "M. Irshad Ibrahim",
+        "et al."
+      ],
       "venue": "Results in Engineering",
       "status": "Under review",
       "year": "2026",
       "summary": "A semi-supervised anomaly pipeline for TFT-LCD panels that lowers the labeling burden and cuts false positives on the factory set.",
       "abstract": "This manuscript describes a parallel, annotation-efficient detector for defects on TFT-LCD lines. Factory validation in the submission reached 89% accuracy and an 11% reduction in false positives against the baseline used in the study. The approach is aimed at lines where pixel-level labels are expensive. Manuscript ID RINENG-D-26-16882, submitted August 2026.",
-      "image": "assets/papers/tft-lcd.svg",
       "links": {}
     },
     {
       "id": "camid",
       "kind": "publication",
       "title": "CAMID: An Assuasive Approach to Reveal the Source Camera through Inconspicuous Evidence",
-      "authors": ["Muhammad Irshad", "Sea Ran Cleon Liew", "Ngai Fong Law", "K. H. Loo"],
+      "authors": [
+        "Muhammad Irshad",
+        "Sea Ran Cleon Liew",
+        "Ngai Fong Law",
+        "K. H. Loo"
+      ],
       "venue": "Forensic Science International: Digital Investigation",
       "status": "Published",
       "year": "2023",
       "summary": "A multi-signature model that names the source camera from weak sensor traces that remain after ordinary image editing.",
       "abstract": "CAMID matches several inconspicuous camera signatures instead of relying on one noise residual. The goal is source attribution that still works after edits that weaken a classic PRNU correlation. The article was published in Forensic Science International: Digital Investigation in 2023 (DOI 10.1016/j.fsidi.2023.301616). It is part of the camera-identification work done with Ngai Fong Law and K. H. Loo at The Hong Kong Polytechnic University.",
-      "image": "assets/papers/source-camera.svg",
       "links": {
         "paper": "https://doi.org/10.1016/j.fsidi.2023.301616",
         "code": "https://github.com/Dr-irshad/Identifying-Source-Cameras-through-Digital-Image-Analysis"
@@ -148,13 +173,20 @@
       "id": "luminous-flux",
       "kind": "publication",
       "title": "A Novel Localization Technique Using Luminous Flux",
-      "authors": ["Muhammad Irshad", "Wenyuan Liu", "Jehangir Arshad", "M. Noman Sohail", "Aparna Murthy", "Maryam Khokhar", "M. Musa Uba"],
+      "authors": [
+        "Muhammad Irshad",
+        "Wenyuan Liu",
+        "Jehangir Arshad",
+        "M. Noman Sohail",
+        "Aparna Murthy",
+        "Maryam Khokhar",
+        "M. Musa Uba"
+      ],
       "venue": "Applied Sciences",
       "status": "Published",
       "year": "2019",
       "summary": "Indoor positioning from visible-light signal strength. A dilution-of-precision term improves short-range accuracy, in the same setting as the doctoral thesis.",
       "abstract": "The paper studies indoor localization over a visible-light channel. LED grids light a room, and position is estimated from received signal strength together with a positional dilution-of-precision term. On the simulated floor the authors report a 24% gain in short-range accuracy when that term is included. Published in Applied Sciences 9(23), 5027, 2019. Visible-light positioning is also the subject of the PhD thesis.",
-      "image": "assets/papers/localization.svg",
       "links": {
         "paper": "https://doi.org/10.3390/app9235027"
       }
@@ -163,13 +195,20 @@
       "id": "iot-ids",
       "kind": "publication",
       "title": "An Intelligent IoT Intrusion Detection System Using HeInit-WGAN and SSO-BNMCNN Based Multivariate Feature Analysis",
-      "authors": ["Jianbin Wu", "Sami Ahmed Haider", "Heejung Yu", "Muhammad Irshad", "Mukesh Soni", "Mohit Kumar Bhadla", "Yousaf Bin Zikria"],
+      "authors": [
+        "Jianbin Wu",
+        "Sami Ahmed Haider",
+        "Heejung Yu",
+        "Muhammad Irshad",
+        "Mukesh Soni",
+        "Mohit Kumar Bhadla",
+        "Yousaf Bin Zikria"
+      ],
       "venue": "Engineering Applications of Artificial Intelligence",
       "status": "Published",
       "year": "2024",
       "summary": "Detects intrusions in IoT traffic by pairing a Wasserstein generator with a neural classifier on multivariate features.",
       "abstract": "The paper builds an intrusion detector for Internet-of-Things traffic. A HeInit Wasserstein GAN expands the training distribution, and an SSO-BNMCNN classifier scores multivariate features. Dr. Ibrahim is a co-author. Published in Engineering Applications of Artificial Intelligence, 2024 (DOI 10.1016/j.engappai.2023.107132).",
-      "image": "assets/papers/iot-ids.svg",
       "links": {
         "paper": "https://doi.org/10.1016/j.engappai.2023.107132"
       }

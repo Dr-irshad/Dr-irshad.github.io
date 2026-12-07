@@ -168,19 +168,23 @@ function renderCard(item) {
   article.className = "pub";
   article.id = item.id;
 
-  const figure = document.createElement("div");
-  figure.className = "thumb-wrap";
-  const image = document.createElement("img");
-  image.className = "thumb";
-  image.src = item.image || "assets/papers/placeholder.svg";
-  image.alt = "";
-  image.setAttribute("aria-hidden", "true");
-  image.addEventListener("error", () => {
-    if (image.dataset.fallback === "1") return;
-    image.dataset.fallback = "1";
-    image.src = "assets/papers/placeholder.svg";
-  });
-  figure.appendChild(image);
+  if (item.image) {
+    const figure = document.createElement("div");
+    figure.className = "thumb-wrap";
+    const image = document.createElement("img");
+    image.className = "thumb";
+    image.src = item.image;
+    image.alt = "";
+    image.setAttribute("aria-hidden", "true");
+    image.addEventListener("error", () => {
+      figure.remove();
+      article.classList.add("pub-no-image");
+    });
+    figure.appendChild(image);
+    article.appendChild(figure);
+  } else {
+    article.classList.add("pub-no-image");
+  }
 
   const body = document.createElement("div");
   const title = document.createElement("h3");
@@ -223,7 +227,7 @@ function renderCard(item) {
   actions.appendChild(abstractButton);
 
   body.append(title, authors, meta, summary, actions);
-  article.append(figure, body);
+  article.append(body);
   return article;
 }
 

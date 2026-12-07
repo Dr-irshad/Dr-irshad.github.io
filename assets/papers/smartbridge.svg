@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
-  <rect width="640" height="440" fill="#e7eef5"/>
-  <path d="M120 250 Q320 80 520 250" fill="none" stroke="#16324f" stroke-width="12"/>
-  <path d="M160 250 v70 M320 150 v170 M480 250 v70" stroke="#1f4e79" stroke-width="8"/>
-  <path d="M300 190 l28 36" stroke="#c4492c" stroke-width="4"/>
-  <text x="48" y="390" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#16324f">SmartBridge</text>
-</svg>

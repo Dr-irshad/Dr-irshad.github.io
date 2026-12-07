@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
-  <rect width="640" height="440" fill="#e7eef5"/>
-  <rect x="150" y="70" width="340" height="240" rx="12" fill="#f4f7fb" stroke="#16324f" stroke-width="6"/>
-  <path d="M190 120h120M190 170h220M190 220h160M250 120v150M370 120v100" stroke="#1f4e79" stroke-width="6" fill="none"/>
-  <circle cx="250" cy="120" r="8" fill="#8a6432"/>
-  <circle cx="370" cy="170" r="8" fill="#8a6432"/>
-  <circle cx="310" cy="220" r="8" fill="#c4492c"/>
-  <text x="48" y="390" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#16324f">PCBGuard</text>
-</svg>

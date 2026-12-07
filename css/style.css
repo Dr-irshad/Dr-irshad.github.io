@@ -99,6 +99,7 @@ code {
 .brand {
   color: var(--navy-deep);
   font-weight: 700;
+  font-size: 0.95rem;
   letter-spacing: -0.02em;
   text-decoration: none;
   white-space: nowrap;
@@ -548,13 +549,17 @@ h3 {
 
 .pub {
   display: grid;
-  grid-template-columns: 168px minmax(0, 1fr);
+  grid-template-columns: 220px minmax(0, 1fr);
   gap: 1rem 1.15rem;
   align-items: start;
   border: 1px solid var(--line);
   border-radius: 12px;
   padding: 0.85rem;
   background: #fff;
+}
+
+.pub.pub-no-image {
+  grid-template-columns: 1fr;
 }
 
 .pub:hover {
