@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+  <rect width="640" height="440" fill="#e7eef5"/>
+  <ellipse cx="250" cy="200" rx="78" ry="110" fill="none" stroke="#16324f" stroke-width="10"/>
+  <ellipse cx="390" cy="200" rx="78" ry="110" fill="none" stroke="#16324f" stroke-width="10"/>
+  <circle cx="268" cy="188" r="16" fill="#8a6432"/>
+  <circle cx="372" cy="214" r="10" fill="#1f4e79"/>
+  <text x="48" y="390" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#16324f">NephroScan</text>
+</svg>

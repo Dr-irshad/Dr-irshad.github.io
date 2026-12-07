@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+  <rect width="640" height="440" fill="#e7eef5"/>
+  <circle cx="300" cy="120" r="28" fill="none" stroke="#16324f" stroke-width="8"/>
+  <path d="M300 150 v70 M300 185 l-55 40 M300 185 l70 20 M300 220 l-30 80 M300 220 l50 70" fill="none" stroke="#16324f" stroke-width="8" stroke-linecap="round"/>
+  <path d="M120 340 h400" stroke="#8a6432" stroke-width="4"/>
+  <text x="48" y="390" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#16324f">SentinelCare</text>
+</svg>

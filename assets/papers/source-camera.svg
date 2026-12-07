@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+  <rect width="640" height="440" fill="#e7eef5"/>
+  <rect x="180" y="120" width="280" height="180" rx="18" fill="#f8fafc" stroke="#16324f" stroke-width="8"/>
+  <circle cx="320" cy="210" r="52" fill="none" stroke="#1f4e79" stroke-width="8"/>
+  <circle cx="320" cy="210" r="18" fill="#8a6432"/>
+  <rect x="230" y="100" width="70" height="28" rx="6" fill="#16324f"/>
+  <text x="48" y="390" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#16324f">Source camera</text>
+</svg>

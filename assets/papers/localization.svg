@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+  <rect width="640" height="440" fill="#e7eef5"/>
+  <circle cx="220" cy="120" r="16" fill="#8a6432"/>
+  <circle cx="420" cy="120" r="16" fill="#8a6432"/>
+  <circle cx="320" cy="90" r="16" fill="#8a6432"/>
+  <path d="M220 120 L310 240 M420 120 L310 240 M320 90 L310 240" stroke="#1f4e79" stroke-width="3"/>
+  <circle cx="310" cy="240" r="12" fill="#16324f"/>
+  <text x="48" y="390" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#16324f">Visible-light positioning</text>
+</svg>

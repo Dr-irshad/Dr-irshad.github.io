@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440">
+  <rect width="640" height="440" fill="#e7eef5"/>
+  <rect x="140" y="90" width="360" height="210" rx="8" fill="#f8fafc" stroke="#16324f" stroke-width="6"/>
+  <rect x="180" y="130" width="70" height="50" fill="#d5e0ea"/>
+  <rect x="270" y="130" width="70" height="50" fill="#d5e0ea"/>
+  <rect x="360" y="130" width="70" height="50" fill="#f3d2c6" stroke="#c4492c" stroke-width="3"/>
+  <rect x="180" y="200" width="70" height="50" fill="#d5e0ea"/>
+  <rect x="270" y="200" width="70" height="50" fill="#d5e0ea"/>
+  <rect x="360" y="200" width="70" height="50" fill="#d5e0ea"/>
+  <text x="48" y="390" font-family="Inter, Segoe UI, sans-serif" font-size="28" font-weight="700" fill="#16324f">RT-DefectNet</text>
+</svg>
