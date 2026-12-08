@@ -178,7 +178,7 @@
       "venue": "Open-source project",
       "status": "Industrial inspection",
       "summary": "Detects mouse bites, spurs, missing holes, shorts, open circuits, and spurious copper on printed circuit boards with YOLO and comparative detectors.",
-      "abstract": "PCBGuard classifies six printed-circuit defect types: mouse bite, spur, missing hole, short, open circuit, and spurious copper. The repository compares YOLOv8, YOLOv5, Faster R-CNN, and EfficientNet on an augmented board set. The result table lists YOLOv8 at 0.94 precision, 0.92 recall, and 0.93 F1. The work was developed with Umar Farooq. A related manufacturing study, RT-DefectNet, is in co-author revision before submission to an IEEE Transactions journal.",
+      "abstract": "PCBGuard classifies six printed-circuit defect types: mouse bite, spur, missing hole, short, open circuit, and spurious copper. The repository compares YOLOv8, YOLOv5, Faster R-CNN, and EfficientNet on an augmented board set. The result table lists YOLOv8 at 0.94 precision, 0.92 recall, and 0.93 F1. The work was developed with Umar Farooq.",
       "image": "assets/papers/pcb-arch.jpg",
       "links": {
         "code": "https://github.com/Dr-irshad/PCBGuard-AI-Powered-PCB-Defect-Detection-and-Analysis"
@@ -299,73 +299,6 @@
       "links": {
         "code": "https://github.com/Dr-irshad/Smart-PPE-Detection-AI-Based-Segmentation-for-Construction-Worker-Safety"
       },
-      "topics": [
-        "industrial"
-      ]
-    },
-    {
-      "id": "source-cameras",
-      "kind": "project",
-      "title": "Identifying Source Cameras through Digital Image Analysis",
-      "authors": [
-        "Dr Muhammad Irshad Ibrahim"
-      ],
-      "venue": "Open-source project",
-      "status": "Digital forensics",
-      "year": "2023",
-      "summary": "Attributes a photograph to its camera from sensor pattern noise, and localizes tampering, using the IMGCAT and CAMID models.",
-      "abstract": "This line of work, carried out at The Hong Kong Polytechnic University, reads photo-response non-uniformity and related sensor traces to name the camera behind an image. IMGCAT pulls features from PRNU block grids with a 1D convolutional network. CAMID matches several weak signatures at once, which holds up better when an editor has damaged a single noise residual. On the benchmarks reported for that project, multi-class camera profiling reached 96% accuracy, and pixel-level tampering localization reached 89% precision. The peer-reviewed CAMID article appeared in Forensic Science International: Digital Investigation (2023). A companion chapter, CamCarv, studies the same problem after seam carving (Springer, DOI 10.1007/978-3-031-23480-4_2).",
-      "links": {
-        "paper": "https://doi.org/10.1016/j.fsidi.2023.301616",
-        "code": "https://github.com/Dr-irshad/Identifying-Source-Cameras-through-Digital-Image-Analysis"
-      },
-      "topics": [
-        "forensics"
-      ]
-    },
-    {
-      "id": "nephroscan",
-      "kind": "project",
-      "title": "NephroScan: AI-Powered Kidney Disease Diagnosis",
-      "authors": [
-        "Dr Muhammad Irshad Ibrahim"
-      ],
-      "venue": "Open-source project",
-      "status": "Medical imaging",
-      "summary": "Reads kidney ultrasound, CT, and MRI for tumors, cysts, and stones so clinicians can review suspected disease earlier and track it over time.",
-      "abstract": "NephroScan is a computer-vision aid for kidney studies. The public repository describes a YOLO segmentation pipeline, trained with TensorFlow and Keras, that marks tumors, cysts, and stones on ultrasound, CT, and MRI. It is built for real-time review alongside a clinician, not as a standalone diagnosis. In the FLAIR prototype, a U-Net model on kidney CT reached 94% accuracy and improved detection recall by 12% over the conventional baseline used in that pilot.",
-      "links": {
-        "code": "https://github.com/Dr-irshad/NephroScan-AI-Powered-Kidney-Disease-Diagnosis"
-      },
-      "topics": [
-        "medical"
-      ]
-    },
-    {
-      "id": "stroke-sketch",
-      "kind": "project",
-      "title": "Evaluating Attention-Guided Stroke Location Inversion for Explainable Sketch Recognition: A Paired Multi-Seed Study",
-      "authors": [
-        "Dr Muhammad Irshad Ibrahim"
-      ],
-      "venue": "Scientific Reports",
-      "status": "Final peer review",
-      "year": "2026",
-      "summary": "Revised manuscript in the final stage of peer review at Scientific Reports (Springer Nature).",
-      "abstract": "The revised manuscript, Evaluating Attention-Guided Stroke Location Inversion for Explainable Sketch Recognition: A Paired Multi-Seed Study, is in the final stage of peer review at Scientific Reports (Springer Nature)."
-    },
-    {
-      "id": "rt-defectnet",
-      "kind": "project",
-      "title": "RT-DefectNet",
-      "authors": [
-        "Dr Muhammad Irshad Ibrahim"
-      ],
-      "venue": "IEEE Transactions",
-      "status": "Co-author revision",
-      "year": "2026",
-      "summary": "The manuscript is with co-authors for revision before submission to an IEEE Transactions journal.",
-      "abstract": "RT-DefectNet is undergoing co-author revision prior to submission to an IEEE Transactions journal.",
       "topics": [
         "industrial"
       ]
