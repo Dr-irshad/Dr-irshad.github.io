@@ -168,46 +168,6 @@
       ]
     },
     {
-      "id": "pcbguard",
-      "kind": "project",
-      "title": "PCBGuard: AI-Powered PCB Defect Detection and Analysis",
-      "authors": [
-        "Dr Muhammad Irshad Ibrahim",
-        "Umar Farooq"
-      ],
-      "venue": "Open-source project",
-      "status": "Industrial inspection",
-      "summary": "Detects mouse bites, spurs, missing holes, shorts, open circuits, and spurious copper on printed circuit boards with YOLO and comparative detectors.",
-      "abstract": "PCBGuard classifies six printed-circuit defect types: mouse bite, spur, missing hole, short, open circuit, and spurious copper. The repository compares YOLOv8, YOLOv5, Faster R-CNN, and EfficientNet on an augmented board set. The result table lists YOLOv8 at 0.94 precision, 0.92 recall, and 0.93 F1. The work was developed with Umar Farooq.",
-      "image": "assets/papers/pcb-arch.jpg",
-      "links": {
-        "code": "https://github.com/Dr-irshad/PCBGuard-AI-Powered-PCB-Defect-Detection-and-Analysis"
-      },
-      "topics": [
-        "industrial"
-      ]
-    },
-    {
-      "id": "smartbridge",
-      "kind": "project",
-      "title": "SmartBridge: Automated Crack Detection Analysis",
-      "authors": [
-        "Dr Muhammad Irshad Ibrahim"
-      ],
-      "venue": "Open-source project",
-      "status": "Structural inspection",
-      "year": "2025",
-      "summary": "Finds cracks on bridges with a YOLO detector and multi-agent reinforcement learning, aimed at drone and embedded-GPU inspection.",
-      "abstract": "SmartBridge is a structural-health workflow for bridges and similar concrete surfaces. A YOLO detector proposes crack regions, and multi-agent reinforcement learning is used to cut false alarms and assemble a maintenance report. The stack is meant for drones and edge GPUs, with ONNX and TensorRT export. At FLAIR, a DeepLab crack pipeline improved inference speed by about 15% after pruning and TensorRT optimization. The repository reports a separate evaluation at about 94% precision and 95% mAP@0.5 on its curated bridge-surface set.",
-      "image": "assets/papers/bridge-arch.png",
-      "links": {
-        "code": "https://github.com/Dr-irshad/SmartBridge-Automated-Crack-Detection-Analysis"
-      },
-      "topics": [
-        "industrial"
-      ]
-    },
-    {
       "id": "ring-fight",
       "kind": "project",
       "title": "Ring-Fight Vision: Markerless Pose Action Recognition",
@@ -298,6 +258,46 @@
       "image": "assets/papers/ppe-arch.png",
       "links": {
         "code": "https://github.com/Dr-irshad/Smart-PPE-Detection-AI-Based-Segmentation-for-Construction-Worker-Safety"
+      },
+      "topics": [
+        "industrial"
+      ]
+    },
+    {
+      "id": "pcbguard",
+      "kind": "project",
+      "title": "PCBGuard: AI-Powered PCB Defect Detection and Analysis",
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim",
+        "Umar Farooq"
+      ],
+      "venue": "Open-source project",
+      "status": "Industrial inspection",
+      "summary": "Detects mouse bites, spurs, missing holes, shorts, open circuits, and spurious copper on printed circuit boards with YOLO and comparative detectors.",
+      "abstract": "PCBGuard classifies six printed-circuit defect types: mouse bite, spur, missing hole, short, open circuit, and spurious copper. The repository compares YOLOv8, YOLOv5, Faster R-CNN, and EfficientNet on an augmented board set. The result table lists YOLOv8 at 0.94 precision, 0.92 recall, and 0.93 F1. The work was developed with Umar Farooq.",
+      "image": "assets/papers/pcb-arch.jpg",
+      "links": {
+        "code": "https://github.com/Dr-irshad/PCBGuard-AI-Powered-PCB-Defect-Detection-and-Analysis"
+      },
+      "topics": [
+        "industrial"
+      ]
+    },
+    {
+      "id": "smartbridge",
+      "kind": "project",
+      "title": "SmartBridge: Automated Crack Detection Analysis",
+      "authors": [
+        "Dr Muhammad Irshad Ibrahim"
+      ],
+      "venue": "Open-source project",
+      "status": "Structural inspection",
+      "year": "2025",
+      "summary": "Finds cracks on bridges with a YOLO detector and multi-agent reinforcement learning, aimed at drone and embedded-GPU inspection.",
+      "abstract": "SmartBridge is a structural-health workflow for bridges and similar concrete surfaces. A YOLO detector proposes crack regions, and multi-agent reinforcement learning is used to cut false alarms and assemble a maintenance report. The stack is meant for drones and edge GPUs, with ONNX and TensorRT export. At FLAIR, a DeepLab crack pipeline improved inference speed by about 15% after pruning and TensorRT optimization. The repository reports a separate evaluation at about 94% precision and 95% mAP@0.5 on its curated bridge-surface set.",
+      "image": "assets/papers/bridge-arch.png",
+      "links": {
+        "code": "https://github.com/Dr-irshad/SmartBridge-Automated-Crack-Detection-Analysis"
       },
       "topics": [
         "industrial"
