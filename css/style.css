@@ -119,6 +119,7 @@ h3,
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 32px;
   width: min(1140px, 100%);
   max-width: 1140px;
   height: 64px;
@@ -139,6 +140,7 @@ h3,
   letter-spacing: -0.02em;
   text-decoration: none;
   flex: none;
+  margin-right: 12px;
 }
 
 .nav-cluster {
